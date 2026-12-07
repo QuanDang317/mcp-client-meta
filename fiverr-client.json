@@ -1,0 +1,16 @@
+{
+  "client_id": "https://quandang317.github.io/mcp-client-meta/fiverr-client.json",
+  "client_name": "Team-Agents Fiverr Seller MCP (Read-Only PoC)",
+  "redirect_uris": [
+    "http://127.0.0.1:4568/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "inbox_read order_read"
+}
